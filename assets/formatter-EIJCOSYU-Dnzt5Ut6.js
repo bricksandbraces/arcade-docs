@@ -1,1 +1,0 @@
-import{n as e}from"./chunk-jRWAZmH_.js";import{$c as t,Qc as n,Zc as r,cl as i,el as a,ll as o}from"./iframe-CTg6YzjY.js";var s;e((()=>{t(),n(),o(),s=(0,i(a(),1).default)(2)(async(e,t)=>e===!1?t:r(t))}))();export{s as formatter};
