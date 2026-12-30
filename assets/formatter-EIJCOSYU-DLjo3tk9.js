@@ -1,0 +1,1 @@
+import{n as e}from"./chunk-jRWAZmH_.js";import{Sl as t,dl as n,fl as r,pl as i,ul as a,xl as o}from"./iframe-BPSGOnV8.js";var s;e((()=>{r(),n(),t(),s=(0,o(i(),1).default)(2)(async(e,t)=>e===!1?t:a(t))}))();export{s as formatter};

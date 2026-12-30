@@ -1,0 +1,7 @@
+import{n as e,o as t}from"./chunk-jRWAZmH_.js";import{Cl as n,Qn as r,cl as i,qn as a,t as o}from"./iframe-BPSGOnV8.js";import{n as s,t as c}from"./figmaDesign-D2IpkIki.js";import{n as l,t as u}from"./figmaFrame-DZZSspsa.js";import{n as d,r as f}from"./figma-DWgS_3Ql.js";var p,m,h,g,_,v,y;e((()=>{o(),n(),s(),f(),l(),p=i(),m=t(n(),1),h={yellow:`5578:17358`,red:`5578:17364`,green:`5578:17370`,blue:`5578:17376`,cyan:`5578:17382`,orange:`5578:17388`,gray:`5578:17394`,purple:`5578:17400`},g={title:`Components/EventCalendar/EventCalendarMonthAppointment`,component:a,tags:[`autodocs`],parameters:{design:c(d(`5578:17353`))},argTypes:{color:{control:`select`,options:r}},args:{title:`Title`,color:`yellow`},render:e=>(0,p.jsx)(u,{node:h[e.color??`yellow`],width:98,height:16,children:(0,p.jsx)(a,{...e})})},_={},v={render:e=>(0,p.jsx)(`div`,{className:`flex flex-col gap-8`,style:{width:98},children:r.map(t=>(0,m.createElement)(a,{...e,key:t,color:t}))})},_.parameters={..._.parameters,docs:{..._.parameters?.docs,source:{originalSource:`{}`,..._.parameters?.docs?.source}}},v.parameters={...v.parameters,docs:{...v.parameters?.docs,source:{originalSource:`{
+  render: args => <div className="flex flex-col gap-8" style={{
+    width: 98
+  }}>
+      {EventCalendarColors.map(color => <EventCalendarMonthAppointment {...args} key={color} color={color} />)}
+    </div>
+}`,...v.parameters?.docs?.source}}},y=[`FullDay`,`AllColors`]}))();export{v as AllColors,_ as FullDay,y as __namedExportsOrder,g as default};
